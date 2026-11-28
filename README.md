@@ -77,6 +77,7 @@ This program was primarily developed and tested on macOS. It is designed to be c
 ## Usage
 When it is the first time running the program, after compile and run the program in the terminal, it will display "No such file found" because there is no vocab.txt created yet. And then it will display the menu.
 
+```text
 No such file found.
 
 Academic Vocabulary Organizer
@@ -89,30 +90,39 @@ Academic Vocabulary Organizer
 6) Exit
 ------------------------------
 Enter your choice:
+```
 
-### Example: Add an new vocabulary
+### Example: Add a new vocabulary
 
-**Input**
+**Input:**
+```text
 Enter your choice: 1
 Enter a word: thread
 Enter the definition: let one program do many tasks at once
 Enter the course: CS 180
+```
 
-**Output**
+**Output:**
+```text
 Added the vocabulary.
 (The program displays the main menu again.)
+```
 
 ### Example: Review vocabulary by course
 
-**Input**
+**Input:**
+```text
 Enter your choice: 4
 Enter the course you want to review: CS 180
+```
 
-**Output**
+**Output:**
+```text
 Word: thread
 Definition: let one program do many tasks at once
 Course: CS 180
 (The program displays the main menu again.)
+```
 
 ## Roadmap
 
@@ -126,6 +136,7 @@ Course: CS 180
 ## Demo
 
 [Video Walkthrough](https://youtu.be/_B1NdTlXzSQ)
+
 ## Author
 
 Yelena Zhou, https://github.com/YelenaZhou
